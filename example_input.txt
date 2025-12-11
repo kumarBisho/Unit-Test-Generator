@@ -1,0 +1,7 @@
+public int GetDiscount(int price)
+{
+    if (price > 100)
+        return 10;
+    return 0;
+}
+
